@@ -344,7 +344,7 @@ function App() {
             <RoleCarousel />
             <div className="actions">
               <a className="button primary" href="#projects">VIEW MY WORK <span aria-hidden="true">↗</span></a>
-              <a className="button secondary radial-reveal-button" href="/Sritharan-Resume.pdf" download="Sritharan-Resume.pdf">DOWNLOAD RESUME <span aria-hidden="true">↓</span></a>
+              <a className="button secondary radial-reveal-button" href={`${import.meta.env.BASE_URL}Sritharan-Resume.pdf`} target="_blank" rel="noopener noreferrer">VIEW MY RESUME <span aria-hidden="true">↗</span></a>
             </div>
             <div className="social-heading"><span /> CONNECT WITH ME <span /></div>
             <div className="socials">
